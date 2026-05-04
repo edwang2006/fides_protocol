@@ -1,0 +1,28 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# ZKP artifacts (large files)
+protocol/circuits/access_scope/build/pot12_*.ptau
+protocol/circuits/access_scope/build/pot13_*.ptau
+protocol/circuits/access_scope/build/access_scope_0000.zkey
+protocol/circuits/access_scope/build/witness.wtns
+
+# Solana
+protocol/contracts/target/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

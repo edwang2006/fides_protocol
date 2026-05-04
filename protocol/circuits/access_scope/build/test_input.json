@@ -1,0 +1,12 @@
+{
+  "actual_tool_hash": "1234567890",
+  "actual_content_hash": "9876543210",
+  "tool_merkle_path": ["0", "0", "0", "0"],
+  "tool_merkle_indices": ["0", "0", "0", "0"],
+  "content_merkle_path": ["0", "0", "0", "0"],
+  "content_merkle_indices": ["0", "0", "0", "0"],
+  "allowed_tools_root": "10772613722308037337656166822969624049608816792225981345404482009703751472428",
+  "allowed_content_root": "8151732571479743670442580090552271248480541335439066930655962018567842903830",
+  "operation_id": "42",
+  "timestamp": "1234567890"
+}
